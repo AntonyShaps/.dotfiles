@@ -1,0 +1,5 @@
+pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	1	nvim	:nvim serve_llm.py
+pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
+pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
+window	0	1	:nvim	1	:*	221a,178x57,0,0{101x57,0,0,1,76x57,102,0[76x28,102,0,2,76x28,102,29,4]}	:
+state	0	

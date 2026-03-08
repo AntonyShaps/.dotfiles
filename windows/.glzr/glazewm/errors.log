@@ -1,0 +1,10 @@
+[2m2026-02-07T13:43:31.352987Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'ghostty'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2026-02-07T13:47:00.665820Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'ghostty'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2026-02-07T16:39:53.127987Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Another instance of the application is already running.
+[2m2026-02-07T16:40:01.028933Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected '-' indicator at line 7 column 55, while parsing a block collection at line 6 column 5
+[2m2026-02-07T16:42:21.113379Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected '-' indicator at line 7 column 55, while parsing a block collection at line 6 column 5
+[2m2026-02-07T16:43:45.521937Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected '-' indicator at line 7 column 55, while parsing a block collection at line 6 column 5

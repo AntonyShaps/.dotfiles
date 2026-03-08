@@ -1,0 +1,6 @@
+pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	nvim	:nvim scripts/ocr.py
+pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	nvim	:nvim download_models.py
+pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	zsh	:
+pane	0	1	1	:*	3	Anton	:/home/anton/repos/master_thesis_local_graph_rag/models/LightOnOCR-2-1B	0	zsh	:
+window	0	1	:[tmux]	1	:*	ddac,118x57,0,0[118x28,0,0{56x28,0,0,1,61x28,57,0,2},118x28,0,29{57x28,0,29,3,60x28,58,29,4}]	:
+state	0	

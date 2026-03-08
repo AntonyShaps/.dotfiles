@@ -1,0 +1,6 @@
+pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	nvim	:nvim scripts/ocr.py
+pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	nvim	:nvim download_models.py
+pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	watch	:watch -n 1 nvidia-smi
+pane	0	1	1	:*	3	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	nvim	:nvim pdf_to_image.py
+window	0	1	:nvim	1	:*	1253,341x57,0,0[341x28,0,0{169x28,0,0,1,171x28,170,0,2},341x28,0,29{170x28,0,29,3,170x28,171,29,4}]	:
+state	0	

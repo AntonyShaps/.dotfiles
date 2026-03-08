@@ -1,0 +1,5 @@
+pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	nvim	:nvim chunking.py
+pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	zsh	:
+pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
+window	0	1	:[tmux]	1	:*	e6a3,230x57,0,0{113x57,0,0,1,58x57,114,0,8,57x57,173,0,9}	:
+state	0	

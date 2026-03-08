@@ -1,0 +1,6 @@
+pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	zsh	:
+pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
+pane	0	1	1	:*	2	:/home/anton/repos/master_thesis_local_graph_rag	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
+pane	0	1	1	:*	3	OC | Docker compose for graph rag setup	:/home/anton/repos/master_thesis_local_graph_rag	0	opencode	:opencode
+window	0	1	:zsh	1	:*	69c8,119x57,0,0{37x57,0,0,1,11x57,38,0,4,27x57,50,0,2,41x57,78,0,3}	:
+state	0	

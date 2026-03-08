@@ -1,0 +1,5 @@
+pane	MasterThesis	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	zsh	:
+pane	MasterThesis	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	nvim	:nvim download.py
+pane	MasterThesis	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	nvim	:nvim pdf_to_image.py
+window	MasterThesis	1	:zsh	1	:*	f40d,113x57,0,0{54x57,0,0[54x28,0,0,1,54x28,0,29,2],58x57,55,0,3}	:
+state	MasterThesis	

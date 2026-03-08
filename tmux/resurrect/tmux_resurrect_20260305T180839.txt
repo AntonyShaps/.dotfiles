@@ -1,0 +1,4 @@
+pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
+pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	zsh	:
+window	0	1	:zsh	1	:*	6a72,170x57,0,0{84x57,0,0,1,85x57,85,0,2}	:
+state	0	

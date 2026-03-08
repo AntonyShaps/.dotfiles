@@ -1,0 +1,6 @@
+pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	nvim	:nvim scripts/ocr.py
+pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	zsh	:
+pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
+pane	0	1	1	:*	3	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	nvim	:nvim pdf_to_image.py
+window	0	1	:zsh	1	:*	bdbb,200x57,0,0[200x28,0,0{99x28,0,0,1,100x28,100,0,2},200x28,0,29{100x28,0,29,3,99x28,101,29,4}]	:
+state	0	

@@ -1,0 +1,4 @@
+pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	uv	:uv run -m scripts.ocr
+pane	0	1	1	:*	1	:/home/anton/repos/master_thesis_local_graph_rag	1	zsh	1661	:
+window	0	1	:zsh	1	:*	46b2,113x57,0,0{71x57,0,0,1,41x57,72,0,2}	:
+state	0	
