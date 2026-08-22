@@ -1,5 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag/models/Mistral-7B-Instruct-v0.3	1	zsh	:
-pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
-pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
-window	0	1	:zsh	1	:*	5f2e,204x57,0,0{123x57,0,0,1,53x57,124,0,2,26x57,178,0,3}	:
-state	0	

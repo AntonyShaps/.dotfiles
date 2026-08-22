@@ -1,0 +1,3 @@
+pane	second-brain-back-0	1	1	:*	1	Anton	:/home/anton/repos/second-brain/backend	1	nvim	:nvim .
+window	second-brain-back-0	1	:nvim	1	:*	cabe,198x56,0,0,1	:
+state	second-brain-back-0	

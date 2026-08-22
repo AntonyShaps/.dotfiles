@@ -1,3 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/.config/tmux	1	zsh	:
-window	0	1	:zsh	1	:*	ca3d,170x57,0,0,0	:
-state	0	

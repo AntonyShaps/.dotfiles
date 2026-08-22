@@ -1,5 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	nvim	:nvim serve_llm.py
-pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	uv	:uv run uvicorn scripts.serve_llm:app --host 0.0.0.0 --port 8000
-pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	watch	:watch -n 0.5 nvidia-smi
-window	0	1	:uv	1	:*	ac60,113x57,0,0{58x57,0,0,1,54x57,59,0[54x28,59,0,2,54x28,59,29,4]}	:
-state	0	

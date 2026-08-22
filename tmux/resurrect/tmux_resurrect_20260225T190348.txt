@@ -1,6 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	nvim	:nvim scripts/ocr.py
-pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	nvim	:nvim download_models.py
-pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	nvim	:nvim pyproject.toml
-pane	0	1	1	:*	3	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
-window	0	1	:nvim	1	:*	a9e0,178x57,0,0[178x28,0,0{86x28,0,0,1,91x28,87,0,2},178x28,0,29{87x28,0,29,3,90x28,88,29,4}]	:
-state	0	

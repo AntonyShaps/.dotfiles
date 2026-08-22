@@ -1,3 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	zsh	:
-window	0	1	:zsh	1	:*	c79e,77x57,0,0,1	:
-state	0	

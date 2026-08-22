@@ -1,4 +1,0 @@
-pane	MasterThesis	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	1	zsh	:
-pane	MasterThesis	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	zsh	:
-window	MasterThesis	1	:zsh	1	:*	67c0,241x57,0,0{120x57,0,0,0,120x57,121,0,3}	:
-state	MasterThesis	

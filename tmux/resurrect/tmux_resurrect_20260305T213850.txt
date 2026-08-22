@@ -1,4 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	nvim	:nvim scripts/download_models.py
-pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	uv	:uv run -m scripts.download_models
-window	0	1	:nvim	1	:*	bb65,195x57,0,0{101x57,0,0,1,93x57,102,0,2}	:
-state	0	

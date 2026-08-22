@@ -1,5 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	1	nvim	:nvim serve_llm.py
-pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
-pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	nvim	:nvim paths.py
-window	0	1	:nvim	1	:*	a3f9,131x57,0,0{77x57,0,0,1,53x57,78,0[53x28,78,0,2,53x28,78,29,4]}	:
-state	0	

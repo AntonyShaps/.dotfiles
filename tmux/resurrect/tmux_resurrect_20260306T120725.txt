@@ -1,5 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	0	zsh	:
-pane	0	1	1	:*	1	:/home/anton/repos/master_thesis_local_graph_rag	:/home/anton/repos/master_thesis_local_graph_rag/data/markdown	0	nvim	:nvim nvidia.md
-pane	0	1	1	:*	2	OC | Docker compose for graph rag setup	:/home/anton/repos/master_thesis_local_graph_rag	1	opencode	:opencode
-window	0	1	:opencode	1	:*	6c11,341x57,0,0{122x57,0,0,1,109x57,123,0,2,108x57,233,0,3}	:
-state	0	

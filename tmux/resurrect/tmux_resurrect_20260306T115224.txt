@@ -1,5 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	nvim	:nvim docker-compose.yml
-pane	0	1	1	:*	1	:/home/anton/repos/master_thesis_local_graph_rag	:/home/anton/repos/master_thesis_local_graph_rag/data/markdown	0	nvim	:nvim nvidia.md
-pane	0	1	1	:*	2	OC | Docker compose for graph rag setup	:/home/anton/repos/master_thesis_local_graph_rag	0	opencode	:opencode
-window	0	1	:nvim	1	:*	4003,213x57,0,0{79x57,0,0,1,66x57,80,0,2,66x57,147,0,3}	:
-state	0	

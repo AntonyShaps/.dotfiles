@@ -1,3 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag/scripts	1	nvim	:nvim ocr_nanonets.py
-window	0	1	:nvim	1	:*	cb3e,172x57,0,0,1	:
-state	0	

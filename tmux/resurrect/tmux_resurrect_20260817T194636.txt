@@ -1,0 +1,5 @@
+pane	2	1	1	:*	1	Anton	:/home/anton/.config/nvim/lua	1	zsh	:
+pane	second-brain-back-0	1	1	:*	1	Anton	:/home/anton/repos/second-brain/backend	1	nvim	:nvim .
+window	2	1	:zsh	1	:*	c4fe,310x56,0,0,1	:
+window	second-brain-back-0	1	:nvim	1	:*	c5ff,103x56,0,0,2	:
+state	second-brain-back-0	2

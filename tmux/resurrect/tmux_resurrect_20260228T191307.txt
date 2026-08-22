@@ -1,5 +1,0 @@
-pane	0	1	1	:*	0	Anton	:/home/anton/repos/master_thesis_local_graph_rag	1	nvim	:nvim docker-compose.yml
-pane	0	1	1	:*	1	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	zsh	:
-pane	0	1	1	:*	2	Anton	:/home/anton/repos/master_thesis_local_graph_rag	0	docker	:docker compose up
-window	0	1	:nvim	1	:*	0758,218x57,0,0{109x57,0,0,1,54x57,110,0,2,53x57,165,0,3}	:
-state	0	
